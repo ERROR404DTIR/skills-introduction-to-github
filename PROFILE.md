@@ -1,2 +1,1 @@
-# Hi Im ERROR404DT
-I'm a junior Backend Developer
+Welcome to my GitHub profile!
